@@ -1,9 +1,9 @@
 import streamlit as st
 import numpy as np
+import shap
 import pandas as pd
 import matplotlib.pyplot as plt
 import joblib
-import shap
 import warnings
 warnings.filterwarnings('ignore')
 model = joblib.load('XG.pkl')
